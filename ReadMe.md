@@ -15,7 +15,7 @@ This Python script allows us to clone placement data with an offset to match the
 
 Note:  This was a very specific case.  The fields were setup for a specific standard of placement data.  I expect I'll need something similar in the future, but with differing fields.  This script was created for one, specific case with a time budget of precisely 0 seconds and was not necessarily created to handle any other use cases.
 
-Most likely, it will need to be significantly for future use.
+Most likely, it will need to be significantly altered for future use.
 
  Use
  * *Copy the csv file that requires manipulation into the same directory as this PlacementReplication001.py script
